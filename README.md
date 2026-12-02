@@ -16,3 +16,7 @@ Beginner programmers sometimes struggle to remember the basic Git workflows such
 - 'git checkout -b ' - creates and switches to a new branch at once.
 - 'git pull' - Fetches and merges the latest changes from the remote repository.
 - 'git push' - Uploads your local commits to github.
+
+## Helpful Learning Resources
+- https://git-scm.com/cheat-sheet
+- https://youtu.be/b4zp02iULYY?si=i6kS6hIkqcAZ4SCx
