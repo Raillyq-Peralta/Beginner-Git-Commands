@@ -1,0 +1,4 @@
+#REFLECTION:
+#1. Yes, we experienced a merging conflict. We had to use Github's conflict editor and figure out how to merge the changes safely without overlapping the other. We safely merged it by putting the lines of my change first, then putting the lines of my groupmate's changes into the proceeding blank lines.
+#2. The code review helped by taking in the opinion of each other. This act of peer reviewing helps in seeing errors the creator didn't see.
+#3. The most challenging part in using Git and Github is encountering merging problems where you can accidentally affect the changes of your groupmates.
